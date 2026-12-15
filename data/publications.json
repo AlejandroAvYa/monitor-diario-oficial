@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12",
-  "total": 164,
+  "last_updated": "2026-12-15",
+  "total": 166,
   "editions_cache": {
     "10-02-2025": 44071,
     "11-02-2025": 44072,
@@ -415,7 +415,8 @@
     "27-11-2026": 44610,
     "02-12-2026": 44614,
     "03-12-2026": 44615,
-    "04-12-2026": 44616
+    "04-12-2026": 44616,
+    "15-12-2026": 44624
   },
   "publications": [
     {
@@ -2556,6 +2557,32 @@
       "pdf_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/12/44597-B/01/2902657.pdf",
       "matched_kw": [
         "Policía de Investigaciones"
+      ],
+      "priority": "normal",
+      "notified": false
+    },
+    {
+      "cve": "2913831",
+      "date": "15-12-2026",
+      "edition_id": "44624",
+      "section": "Normas Particulares",
+      "title": "Resolución exenta número 2000-36356, de 2026.- Notifica resoluciones de multas originadas en procedimientos de fiscalización",
+      "pdf_url": "http://www.diariooficial.interior.gob.cl/publicaciones/2026/12/15/44624/02/2913831.pdf",
+      "matched_kw": [
+        "fiscalización"
+      ],
+      "priority": "normal",
+      "notified": false
+    },
+    {
+      "cve": "2913846",
+      "date": "15-12-2026",
+      "edition_id": "44624",
+      "section": "Normas Particulares",
+      "title": "Resolución exenta número 2000-36359, de 2026.- Notifica resoluciones de multas originadas en procedimientos de fiscalización",
+      "pdf_url": "http://www.diariooficial.interior.gob.cl/publicaciones/2026/12/15/44624/02/2913846.pdf",
+      "matched_kw": [
+        "fiscalización"
       ],
       "priority": "normal",
       "notified": false
