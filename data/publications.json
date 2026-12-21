@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18",
-  "total": 166,
+  "last_updated": "2026-12-21",
+  "total": 167,
   "editions_cache": {
     "10-02-2025": 44071,
     "11-02-2025": 44072,
@@ -418,7 +418,8 @@
     "04-12-2026": 44616,
     "15-12-2026": 44624,
     "17-12-2026": 44626,
-    "18-12-2026": 44627
+    "18-12-2026": 44627,
+    "21-12-2026": 44629
   },
   "publications": [
     {
@@ -2585,6 +2586,19 @@
       "pdf_url": "http://www.diariooficial.interior.gob.cl/publicaciones/2026/12/15/44624/02/2913846.pdf",
       "matched_kw": [
         "fiscalización"
+      ],
+      "priority": "normal",
+      "notified": false
+    },
+    {
+      "cve": "2920293",
+      "date": "21-12-2026",
+      "edition_id": "44629",
+      "section": "Avisos Destacados",
+      "title": "Reposición Cuartel Policía de Investigaciones (PDI), Vallenar (Segundo Llamado)",
+      "pdf_url": "http://www.diariooficial.interior.gob.cl/publicaciones/2026/12/21/44629/04/2920293.pdf",
+      "matched_kw": [
+        "Policía de Investigaciones"
       ],
       "priority": "normal",
       "notified": false
