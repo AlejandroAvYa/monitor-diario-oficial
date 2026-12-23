@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22",
-  "total": 167,
+  "last_updated": "2026-12-23",
+  "total": 168,
   "editions_cache": {
     "10-02-2025": 44071,
     "11-02-2025": 44072,
@@ -420,7 +420,8 @@
     "17-12-2026": 44626,
     "18-12-2026": 44627,
     "21-12-2026": 44629,
-    "22-12-2026": 44630
+    "22-12-2026": 44630,
+    "23-12-2026": 44631
   },
   "publications": [
     {
@@ -2598,6 +2599,19 @@
       "section": "Avisos Destacados",
       "title": "Reposición Cuartel Policía de Investigaciones (PDI), Vallenar (Segundo Llamado)",
       "pdf_url": "http://www.diariooficial.interior.gob.cl/publicaciones/2026/12/21/44629/04/2920293.pdf",
+      "matched_kw": [
+        "Policía de Investigaciones"
+      ],
+      "priority": "normal",
+      "notified": false
+    },
+    {
+      "cve": "2919972",
+      "date": "23-12-2026",
+      "edition_id": "44631",
+      "section": "Normas Generales",
+      "title": "Resolución exenta número 348, de 2026.- Designa Delegada de Protección de Datos Personales en la Policía de Investigaciones de Chile y dispone lo que indica",
+      "pdf_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2919972.pdf",
       "matched_kw": [
         "Policía de Investigaciones"
       ],
